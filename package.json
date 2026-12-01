@@ -1,0 +1,17 @@
+{
+  "name": "realtime-market-monitor",
+  "version": "1.0.0",
+  "description": "Microservicio de monitoreo de precios en tiempo real con Node.js, Express y Socket.io",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["nodejs", "express", "socketio", "websockets", "realtime", "api"],
+  "author": "Luis Martinez",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
